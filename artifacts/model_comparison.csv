@@ -1,0 +1,3 @@
+model,train_weeks,test_weeks,test_mape_pct,test_rmse,test_r2
+RidgeCV Baseline,183,26,30.8388,28670110.44,-0.1651
+Bayesian MMM (PyMC),183,26,29.3935,27281539.52,-0.055
